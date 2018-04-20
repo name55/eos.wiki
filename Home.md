@@ -1,5 +1,5 @@
 
-欢迎来到EOSIO维基。这个资源试图做为开发者直接和EOSIO软件直接互动的指南。EOSIO更高级的解释请查看[README](https://github.com/EOSIO/eos),或者[文档库]（https://github.com/EOSIO/Documentation）。欢迎建议和贡献。
+欢迎来到EOSIO维基。这个资源试图做为开发者直接和EOSIO软件直接互动的指南。EOSIO更高级的解释请查看[README](https://github.com/EOSIO/eos),或者[文档库](https://github.com/EOSIO/Documentation)。欢迎建议和贡献。
 ---
 **维基导航**
 
