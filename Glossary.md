@@ -6,8 +6,7 @@
 | DAC             |                | Decentralized Autonomous Collective, or Decentralized Autonomous Corporation. Described in detail here (need link). 分布式自治公司。 |
 | DAO             |                | Decentralized Autonomous Organization. 分布式自治组织。|
 | Deferred Transaction | defTx | A transaction that is created by a smart contract for later execution at a specific future time. This future transaction can also create another future transaction to happen after itself. Thus, the deferred transaction opens the door to creating infinite loops. The user authorizing the deferred transaction must have the bandwidth to execute that future transaction (this is evaluated when it's scheduled), and the storage to store it until executed. |
-| DLTs            |                |分布式账簿技术。一个分布式账簿（也被称作共享账簿或简称分布式账本技术）是
-是在多个地点，国家或机构中传播的复制，共享和同步数字数据的共识 https://en.wikipedia.org/wiki/Distributed_ledger |
+| DLTs            |                |分布式账簿技术。一个分布式账簿（也被称作共享账簿或简称分布式账本技术）是在多个地点，国家或机构中传播的复制，共享和同步数字数据的共识 https://en.wikipedia.org/wiki/Distributed_ledger |
 | DPoS            |                | Delegated Proof of Stake. Also, "Democracy as Proof of Stake."  DPos是一个许多共识机制的集成，例如，如何在确认产块者的问题上达成共识，如何确认交易和区块是否‘真实有效’，并且不可逆转的确认和处理。|
 |Key pair 密钥对	  | keys		   | 一个公钥和它对应的私钥。 |
 | larimer  BM的姓名 Daniel Larimer       |                | 基础货币EOS的1/1000，1 Larimer = 0.0001 EOS |
